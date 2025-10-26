@@ -1,42 +1,11 @@
-package battleships;
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 
-public abstract class AbstractPlayer {
-    private final String name;
-    protected final Board board;
-    protected AbstractPlayer opponent;
-    public Object getBoard;
+package battleships.gui;
 
-    public AbstractPlayer(String name, Board board) {
-        this.name = name;
-        this.board = board;
-    }
 
-    public String getName() {
-        return this.name;
-    }
+public public class AbstractPlayer {
 
-    public Board getBoard() {
-        return this.board;
-    }
-
-    public void setOpponent(AbstractPlayer other) {
-        this.opponent = other;
-    }
-    public AbstractPlayer getOpponent() {
-        return this.opponent;
-    }
-
-    public abstract boolean isHuman();
-
-    public abstract void promptToTakeTurn(AbstractGame game);
-
-    public abstract void displayResult(Outcome result);
-
-    public abstract void quitGame();
-
-    public class getBoard {
-
-        public getBoard() {
-        }
-    }
 }
